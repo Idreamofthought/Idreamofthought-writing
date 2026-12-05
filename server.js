@@ -1,3 +1,4 @@
+import { publishArticle } from "./publishing-studio.js";
 import "dotenv/config";
 import { loadShootItems, renderShoots } from "./new-shoots.js";
 import express from "express";
@@ -239,6 +240,8 @@ app.use(express.json({ limit: "1mb", verify: (req, _res, buffer) => {
   if (req.path === "/api/webhooks/paypal") req.rawPayPalBody = buffer.toString("utf8");
 } }));
 
+app.get("/api/publishing-studio", generalApiLimiter, authenticateRequest, requireAdmin, (_req,res)=>{issueCsrfCookie(res);res.set("Cache-Control","no-store");res.json({branches:[...new Set(TREE_LEAVES.map(x=>x.branch))],articles:TREE_LEAVES.map(x=>({title:x.title,slug:x.slug,url:treeLeafUrl(x)}))});});
+app.post("/api/publishing-studio", generalApiLimiter, authenticateRequest, requireAdmin, requireCsrf, async(req,res)=>{try{res.json(await publishArticle(req.body,[...new Set(TREE_LEAVES.map(x=>x.branch))]));}catch(e){res.status(400).json({error:e.message});}});
 app.get("/health", (_req, res) => res.json({ ok: true }));
 app.get("/health-and-screen-use", (_req, res) =>
   res.sendFile(path.join(__dirname, "public/health-and-screen-use.html"))
