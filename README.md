@@ -1,28 +1,23 @@
 # I Dream of Thought Writing
 
-**The creative archive and website for I Dream of Thought, with the Breluce game and publishing systems.**
+**The creative archive and publishing website for I Dream of Thought.**
 
 [![CI](https://github.com/Idreamofthought/Idreamofthought-writing/actions/workflows/ci.yml/badge.svg)](https://github.com/Idreamofthought/Idreamofthought-writing/actions/workflows/ci.yml)
 [![Live site](https://img.shields.io/badge/live-idreamofthought.org-38556b)](https://www.idreamofthought.org/)
 
 ![Breluce and I Dream of Thought](public/images/idream-of-thought-social-card.png)
 
-Breluce is a contemplative browser city-building game from Richard Jenkins and
-the I Dream of Thought creative universe. This repository contains its Express
-server, browser client, account and access systems, public site, and canonical
-worldbuilding sources.
-
 I Dream of Thought is a creative home for poetry, fiction, philosophy, dream
-writing, nature, memory, and the ecology of imagination. Its interactive
-flagship is **Breluce**, a dreamlike city-building game about memory, myth, and
-survival.
+writing, nature, memory, and the ecology of imagination.
+
+Breluce is now developed separately in the [Breluce-game repository](https://github.com/Idreamofthought/Breluce-game), with its own [project website](https://breluce.idreamofthought.org/). The technical notes below describe the historical combined platform and retained compatibility systems; they should not be treated as the current standalone game's release documentation.
 
 > Source is available here for viewing and development. No open-source
 > licence is published; all rights are reserved on the code, writing, art,
 > audio, and Breluce lore unless a file states otherwise. See
 > [License and reuse](#license-and-reuse) below.
 
-## Breluce
+## Breluce and the historical combined platform
 
 > **Build a city. Discover its memory.**
 
