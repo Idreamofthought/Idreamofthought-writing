@@ -4,6 +4,7 @@ export const TREE_LEAVES = [
   {"title":"The Lost Art of Enmarvelment","branch":"philosophy-ideas","category":"Essay · Education & Curiosity","slug":"the-lost-art-of-enmarvelment","source":"writing/opinions/the-lost-art-of-enmarvelment.html","published":"2026-12-05"},
   {"title":"Thoughts on Death","branch":"philosophy-ideas","category":"Essay · Life & Mortality","slug":"thoughts-on-death","source":"writing/opinions/thoughts-on-death.html","published":"2026-12-05"},
   {"title":"Thoughts on Talent","branch":"philosophy-ideas","category":"Essay · Talent, judgement & accountability","slug":"thoughts-on-talent","source":"writing/opinions/thoughts-on-talent.html","published":"2026-11-22"},
+  {"title":"Burnt Edges","branch":"poems","category":"Poetry · Memory & Nostalgia","slug":"burnt-edges","source":"writing/poetry/burnt-edges.html","published":"2026-12-07"},
   {"title":"November","branch":"poems","category":"Poetry · November","slug":"november","source":"writing/poetry/november.html","published":"2026-11-12"},
   {"title":"A New Deal for Europe","branch":"politics","category":"Discussion paper · Politics & Society · Europe","slug":"a-new-deal-for-europe","source":"writing/opinions/a-new-deal-for-europe.html","published":"2026-11-11"},
     {"title":"Une dette de gratitude, un devoir d\u0027avenir","branch":"politics","category":"Essai · Politique et société · Français","slug":"une-dette-de-gratitude-un-devoir-davenir","source":"writing/opinions/une-dette-de-gratitude-un-devoir-davenir.html","published":"2026-10-26"},
