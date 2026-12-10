@@ -1,6 +1,7 @@
 // Generated from the 250-post category master and supplemented by newer writing.
 // The writing files remain the source text; these routes give every work a home on the Tree.
 export const TREE_LEAVES = [
+  {"title":"Serial Crime","branch":"politics","category":"Essay · Politics & Society","slug":"serial-crime","source":"writing/opinions/serial-crime.html","published":"2026-12-10"},
   {"title":"The Lost Art of Enmarvelment","branch":"philosophy-ideas","category":"Essay · Education & Curiosity","slug":"the-lost-art-of-enmarvelment","source":"writing/opinions/the-lost-art-of-enmarvelment.html","published":"2026-12-05"},
   {"title":"Thoughts on Death","branch":"philosophy-ideas","category":"Essay · Life & Mortality","slug":"thoughts-on-death","source":"writing/opinions/thoughts-on-death.html","published":"2026-12-05"},
   {"title":"Thoughts on Talent","branch":"philosophy-ideas","category":"Essay · Talent, judgement & accountability","slug":"thoughts-on-talent","source":"writing/opinions/thoughts-on-talent.html","published":"2026-11-22"},
