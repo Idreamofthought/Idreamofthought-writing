@@ -175,7 +175,7 @@ export const TREE_LEAVES = [
     "source": "writing/opinions/waiting-room.html"
   },
   {
-    "title": "From BASIC to Portus",
+    "title": "From BASIC to Breluce",
     "branch": "history-memory",
     "category": "History & Memory",
     "slug": "from-basic-to-portus",
