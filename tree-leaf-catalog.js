@@ -1,6 +1,7 @@
 // Generated from the 250-post category master and supplemented by newer writing.
 // The writing files remain the source text; these routes give every work a home on the Tree.
 export const TREE_LEAVES = [
+  {"title":"Breluce and English Unbound are now on itch.io","branch":"teaching-education","category":"Teaching & Education","slug":"breluce-and-english-unbound-on-itchio","source":"writing/opinions/breluce-and-english-unbound-on-itchio.html","published":"2026-12-11"},
   {"title":"Serial Crime","branch":"politics","category":"Essay · Politics & Society","slug":"serial-crime","source":"writing/opinions/serial-crime.html","published":"2026-12-10"},
   {"title":"The Lost Art of Enmarvelment","branch":"philosophy-ideas","category":"Essay · Education & Curiosity","slug":"the-lost-art-of-enmarvelment","source":"writing/opinions/the-lost-art-of-enmarvelment.html","published":"2026-12-05"},
   {"title":"Thoughts on Death","branch":"philosophy-ideas","category":"Essay · Life & Mortality","slug":"thoughts-on-death","source":"writing/opinions/thoughts-on-death.html","published":"2026-12-05"},
